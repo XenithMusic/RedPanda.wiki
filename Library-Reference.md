@@ -29,12 +29,12 @@ No built in functions yet.
 
 # `console` library
 ## Functions
-### log.print
+### `console.log.print`
 > Parameters:
 > - `message` - Enter a message to be put in the console.
 
 # `system` library
 ## Functions
-### run
+### `system.run`
 > Parameters:
 > - `command` - Command to run
